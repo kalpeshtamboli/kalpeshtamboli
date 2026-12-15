@@ -1,49 +1,34 @@
-<h1 align="center">Hi 👋, I'm Kalpesh Tamboli</h1>
-<h3 align="center">Full-Stack Developer (MERN) who loves building clean, responsive web apps</h3>
+# Kalpesh Tamboli
 
+**React.js / MERN Stack Developer · JavaScript Developer · Full-Stack Web Developer**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+I have about 3 years of experience building web applications, with a focus on React.js, JavaScript and Node.js. I enjoy turning complex requirements into responsive, maintainable interfaces and reliable APIs.
+
+## Technical Skills
+
+**Frontend:** JavaScript (ES6+), React.js, Next.js, Redux Toolkit, Tailwind CSS, Material UI
+
+**Backend:** Node.js, Express.js, REST APIs, JWT authentication
+
+**Database:** MongoDB
+
+**AI Development Tools:** GitHub Copilot, Claude
+
+## Featured Projects
+
+- **Airbnb Clone:** booking interface built with React, Redux Toolkit, Chakra UI/MUI, Google Maps and Stripe. [Repository](https://github.com/kalpeshtamboli/Airbnb)
+- **Auth API:** register and login REST API with Express, MongoDB, JWT and bcrypt. [Repository](https://github.com/kalpeshtamboli/register-login)
+- **ChatGPT-style App:** chat interface built with Express, the OpenAI API and Tailwind CSS. [Repository](https://github.com/kalpeshtamboli/chatgpt-assignment)
+- **Logicloop:** responsive React and Vite interface with carousel and masonry layouts. [Repository](https://github.com/kalpeshtamboli/Logicloop_Assignment) · [Live demo](https://logicloop-assignment.vercel.app)
+- **Todo App:** task manager built with React, Redux Toolkit and Framer Motion. [Repository](https://github.com/kalpeshtamboli/Todo_App)
+
+## GitHub Stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kalpeshtamboli&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalpeshtamboli&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
+## Contact
 
-## 🚀 About me
-
-
-- 💻 I build full-stack web apps with **React, Next.js, Node.js, Express and MongoDB**
-- 🎨 I enjoy crafting responsive UIs with **Tailwind CSS**, Chakra UI and Material UI
-- 🔐 I've built REST APIs with **JWT authentication**, and integrated the **OpenAI API**, Stripe and Google Maps
-- 🌱 Always learning and improving
-
-
-## 🛠️ Featured projects
-
-
-| Project | What it is | Tech |
-|---|---|---|
-| [Airbnb Clone](https://github.com/kalpeshtamboli/Airbnb) | Airbnb-style booking UI with maps and payments | React, Redux Toolkit, Chakra/MUI, Google Maps, Stripe |
-| [ChatGPT App](https://github.com/kalpeshtamboli/chatgpt-assignment) | Chat app powered by the OpenAI API | Express, OpenAI, Tailwind |
-| [Auth API](https://github.com/kalpeshtamboli/register-login) | Register and login REST API | Node, Express, MongoDB, JWT, bcrypt |
-| [Logicloop](https://github.com/kalpeshtamboli/Logicloop_Assignment) · [Live](https://logicloop-assignment.vercel.app) | Responsive UI with carousel and masonry layouts | React, Vite, Tailwind |
-| [Twospoon](https://github.com/kalpeshtamboli/twospoon_Assignment) · [Live](https://twospoon-assignment.vercel.app) | Responsive web interface | React, Vite, Tailwind |
-| [Todo App](https://github.com/kalpeshtamboli/Todo_App) | Animated todo app with state management | React, Redux Toolkit, Framer Motion |
-
-
-## 📊 GitHub stats
-
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kalpeshtamboli&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalpeshtamboli&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-
-<p align="center">⭐ Thanks for visiting!</p>
+- LinkedIn: [linkedin.com/in/kalpesh-tamboli-99bab51bb](https://www.linkedin.com/in/kalpesh-tamboli-99bab51bb/)
