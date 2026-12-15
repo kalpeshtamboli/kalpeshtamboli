@@ -18,8 +18,8 @@ I have about 3 years of experience building web applications, with a focus on Re
 
 - **Airbnb Clone:** booking interface built with React, Redux Toolkit, Chakra UI/MUI, Google Maps and Stripe. [Repository](https://github.com/kalpeshtamboli/Airbnb)
 - **Auth API:** register and login REST API with Express, MongoDB, JWT and bcrypt. [Repository](https://github.com/kalpeshtamboli/register-login)
-- **ChatGPT-style App:** chat interface built with Express, the OpenAI API and Tailwind CSS. [Repository](https://github.com/kalpeshtamboli/chatgpt-assignment)
-- **Logicloop:** responsive React and Vite interface with carousel and masonry layouts. [Repository](https://github.com/kalpeshtamboli/Logicloop_Assignment) · [Live demo](https://logicloop-assignment.vercel.app)
+- **ChatGPT-style App:** chat interface built with Express, the OpenAI API and Tailwind CSS. [Repository](https://github.com/kalpeshtamboli/chatgpt-clone-app)
+- **Logicloop:** responsive React and Vite interface with carousel and masonry layouts. [Repository](https://github.com/kalpeshtamboli/logicloop-react-ui) · [Live demo](https://logicloop-assignment.vercel.app)
 - **Todo App:** task manager built with React, Redux Toolkit and Framer Motion. [Repository](https://github.com/kalpeshtamboli/Todo_App)
 
 ## GitHub Stats
